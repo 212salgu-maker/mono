@@ -18,7 +18,7 @@ const AVATARS = [
   { name: "Rindo",      file: "https://booth.pximg.net/c/620x620/8a7426aa-ba62-4ef0-9e7d-2c8ea96e7c9b/i/3443188/0d655d88-23b0-4e23-a2ab-0e42244abd03_base_resized.jpg", url: "https://booth.pm/ko/items/3443188" },
   { name: "Leefa",      file: "https://booth.pximg.net/c/620x620/a724e93d-5634-41cf-ac1f-8f8985536a5a/i/3659436/975cd340-c669-4298-906d-172b9b5b097a_base_resized.jpg", url: "https://hyuuganatu.booth.pm/items/3659436" },
   { name: "Fonmy",      file: "https://booth.pximg.net/c/620x620/f1182160-0f08-4dc6-aaa9-a5f6ccc1b78e/i/3754944/a8e62c2a-73ad-4a64-8b92-7f963c22a4cc_base_resized.jpg", url: "https://kaerimichi.booth.pm/items/3754944" },
-  { name: "Anri",       file: "anri.webp",       url: "", note: "판매 페이지 없음" },
+  { name: "Anri",       file: "https://booth.pximg.net/9dd190c0-6ce8-4b74-9a14-bd48da37473d/i/3203894/70f7faa1-d1b0-407a-8faa-36c57bb776cf.png", url: "", note: "판매 페이지 없음" },
   { name: "Anon",       file: "https://booth.pximg.net/c/620x620/14387c17-7baa-40da-a7a0-96b004d72619/i/3564947/0f02c1aa-bff9-4022-b1c2-18533267a93f_base_resized.jpg", url: "https://nagatorokoyori.booth.pm/items/3564947" },
   { name: "Chune only", file: "https://booth.pximg.net/c/620x620/ef40f496-b7db-4dc9-9e06-1127a645a568/i/5335595/b4cc7c12-db6b-44e1-adce-2d659fa3eb94_base_resized.jpg", url: "https://sisters.booth.pm/items/5335595" },
 ];
