@@ -4,23 +4,23 @@
    ──────────────────────────────────────────────── */
 
 // 보유 아바타: file 은 사진 파일 이름, url 은 BOOTH 상품 주소
-// 사진을 하나도 안 올리면 이름만 있는 작은 칸으로 뜨고, 올리면 사진 칸이 생깁니다.
+// 사진은 BOOTH 상품 페이지의 대표 사진을 불러옵니다. 내 사진을 쓰려면 file 에 "airi.webp" 처럼 파일 이름을 적습니다.
 const AVATARS = [
-  { name: "Airi",       file: "airi.webp",       url: "https://booth.pm/ko/items/6082686" },
-  { name: "Mayo",       file: "mayo.webp",       url: "https://booth.pm/ko/items/8122803" },
-  { name: "Selestia",   file: "selestia.webp",   url: "https://booth.pm/ko/items/4035411" },
-  { name: "Shinano",    file: "shinano.webp",    url: "https://booth.pm/ko/items/6106863" },
-  { name: "Sio",        file: "sio.webp",        url: "https://booth.pm/ko/items/5650156" },
-  { name: "Moe",        file: "moe.webp",        url: "https://booth.pm/ko/items/4667400" },
-  { name: "Kikyo",      file: "kikyo.webp",      url: "https://booth.pm/ko/items/3681787" },
-  { name: "Manuka",     file: "manuka.webp",     url: "https://booth.pm/ko/items/5058077" },
-  { name: "Ichise",     file: "ichise.webp",     url: "https://ikshop.booth.pm/items/3819580" },
-  { name: "Rindo",      file: "rindo.webp",      url: "https://booth.pm/ko/items/3443188" },
-  { name: "Leefa",      file: "leefa.webp",      url: "https://hyuuganatu.booth.pm/items/3659436" },
-  { name: "Fonmy",      file: "fonmy.webp",      url: "https://kaerimichi.booth.pm/items/3754944" },
+  { name: "Airi",       file: "https://booth.pximg.net/c/620x620/f420c992-4225-4ce0-b751-3a4acdceaab6/i/6082686/81021dbd-ca83-4c3b-8868-230e780b63a3_base_resized.jpg", url: "https://booth.pm/ko/items/6082686" },
+  { name: "Mayo",       file: "https://booth.pximg.net/c/620x620/817e9a9a-020c-4fac-8b21-96f80d6e25cb/i/8122803/d9c776e9-d7e4-4f7c-a091-c777beecf3bb_base_resized.jpg", url: "https://booth.pm/ko/items/8122803" },
+  { name: "Selestia",   file: "https://booth.pximg.net/c/620x620/8a7426aa-ba62-4ef0-9e7d-2c8ea96e7c9b/i/4035411/6f839883-1ab0-48fa-bfca-10c73ab7a33d_base_resized.jpg", url: "https://booth.pm/ko/items/4035411" },
+  { name: "Shinano",    file: "https://booth.pximg.net/c/620x620/ed52788c-0b3b-4e38-9ded-1e5797daf0ef/i/6106863/07bd77df-a8ee-4244-8c4e-16cf7cb584bb_base_resized.jpg", url: "https://booth.pm/ko/items/6106863" },
+  { name: "Sio",        file: "https://booth.pximg.net/c/620x620/817e9a9a-020c-4fac-8b21-96f80d6e25cb/i/5650156/b620a7e2-feae-4c1c-a9da-0364bec82400_base_resized.jpg", url: "https://booth.pm/ko/items/5650156" },
+  { name: "Moe",        file: "https://booth.pximg.net/c/620x620/f420c992-4225-4ce0-b751-3a4acdceaab6/i/4667400/1641b18e-eb97-4cbe-85fd-0f04cd53b46a_base_resized.jpg", url: "https://booth.pm/ko/items/4667400" },
+  { name: "Kikyo",      file: "https://booth.pximg.net/c/620x620/ed52788c-0b3b-4e38-9ded-1e5797daf0ef/i/3681787/2409bb9f-24f3-42dd-8ad6-89a0656f2166_base_resized.jpg", url: "https://booth.pm/ko/items/3681787" },
+  { name: "Manuka",     file: "https://booth.pximg.net/c/620x620/8a7426aa-ba62-4ef0-9e7d-2c8ea96e7c9b/i/5058077/35e30ab7-eebc-4198-8de1-de878da1bae9_base_resized.jpg", url: "https://booth.pm/ko/items/5058077" },
+  { name: "Ichise",     file: "https://booth.pximg.net/c/620x620/ec9d8797-e97d-4d27-8629-8d3982b7b981/i/3819580/a19f564f-bd6c-457f-b2e5-e90474f4cf2c_base_resized.jpg", url: "https://ikshop.booth.pm/items/3819580" },
+  { name: "Rindo",      file: "https://booth.pximg.net/c/620x620/8a7426aa-ba62-4ef0-9e7d-2c8ea96e7c9b/i/3443188/0d655d88-23b0-4e23-a2ab-0e42244abd03_base_resized.jpg", url: "https://booth.pm/ko/items/3443188" },
+  { name: "Leefa",      file: "https://booth.pximg.net/c/620x620/a724e93d-5634-41cf-ac1f-8f8985536a5a/i/3659436/975cd340-c669-4298-906d-172b9b5b097a_base_resized.jpg", url: "https://hyuuganatu.booth.pm/items/3659436" },
+  { name: "Fonmy",      file: "https://booth.pximg.net/c/620x620/f1182160-0f08-4dc6-aaa9-a5f6ccc1b78e/i/3754944/a8e62c2a-73ad-4a64-8b92-7f963c22a4cc_base_resized.jpg", url: "https://kaerimichi.booth.pm/items/3754944" },
   { name: "Anri",       file: "anri.webp",       url: "", note: "판매 페이지 없음" },
-  { name: "Anon",       file: "anon.webp",       url: "https://nagatorokoyori.booth.pm/items/3564947" },
-  { name: "Chune only", file: "chune.webp",      url: "https://sisters.booth.pm/items/5335595" },
+  { name: "Anon",       file: "https://booth.pximg.net/c/620x620/14387c17-7baa-40da-a7a0-96b004d72619/i/3564947/0f02c1aa-bff9-4022-b1c2-18533267a93f_base_resized.jpg", url: "https://nagatorokoyori.booth.pm/items/3564947" },
+  { name: "Chune only", file: "https://booth.pximg.net/c/620x620/ef40f496-b7db-4dc9-9e06-1127a645a568/i/5335595/b4cc7c12-db6b-44e1-adce-2d659fa3eb94_base_resized.jpg", url: "https://sisters.booth.pm/items/5335595" },
 ];
 
 /* 가격표
