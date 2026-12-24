@@ -34,7 +34,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .say p+p{margin-top:6px}
 </style>
 <header class="hero">
-  <h1 style="margin:0"><img src="images/logo.webp" width="1400" height="539" alt="MONO"></h1>
+  <h1 style="margin:0"><img src="logo.webp" width="1400" height="539" alt="MONO"></h1>
   <div class="say">
     <b>작가의 말</b>
     <p>booth에서 파는 캐릭터와 파츠를 이용하여 제작되는 커미션입니다.</p>
@@ -288,7 +288,7 @@ label.row{cursor:pointer}
     const p=el('div','pic'),v=/\.(mp4|webm)$/i.test(o.file),m=el(v?'video':'img');
     if(v){m.muted=m.loop=m.autoplay=m.playsInline=true}else{m.alt=o.name;m.draggable=false}
     m.onerror=()=>{const n=el('div','none');n.append(paw(),'사진 자리',el('br'),o.file);p.replaceChildren(n)};
-    m.src='images/'+o.file; p.append(m); return p};
+    m.src=o.file; p.append(m); return p};
   const card=o=>{const f=el('figure','card'),c=el('figcaption');c.textContent=o.name;f.append(pic(o),c);return f};
   const roll=list=>{
     const w=el('div'),r=el('div','roll'),t=el('div','track'),b=el('div','bar'),i=el('i'),L=el('button','go p'),R=el('button','go n');
@@ -312,7 +312,7 @@ label.row{cursor:pointer}
 
   // 모델 돌리기
   const T=$('#turn'),im=$('img',T),knob=$('.dial i'),n=TURN.count;
-  const src=i=>`images/${TURN.folder}/${String(i+1).padStart(2,'0')}.${TURN.ext}`;
+  const src=i=>`${String(i+1).padStart(2,'0')}.${TURN.ext}`;
   const keep=Array.from({length:n},(_,i)=>{const g=new Image();g.src=src(i);return g});
   let at=TURN.start-1,from=0,x0=null;
   const show=v=>{v=Math.round(v);at=TURN.loop?((v%n)+n)%n:Math.max(0,Math.min(n-1,v));im.src=keep[at].src;knob.style.left=at/Math.max(1,n-1)*100+'%';T.setAttribute('aria-valuenow',at+1)};
@@ -323,7 +323,7 @@ label.row{cursor:pointer}
   T.onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();show(at+d)}};
 
   // 전후 비교
-  const C=$('#cmp'); $('.be').src='images/'+HAIR.before; $('.af').src='images/'+HAIR.after;
+  const C=$('#cmp'); $('.be').src=HAIR.before; $('.af').src=HAIR.after;
   $('#cmpRange').oninput=e=>C.style.setProperty('--x',e.target.value+'%');
 
   // 보유 아바타
