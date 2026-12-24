@@ -3,12 +3,24 @@
    한 줄이 한 칸입니다. 줄을 복사하면 늘어나고, 지우면 줄어듭니다.
    ──────────────────────────────────────────────── */
 
-// 보유 아바타: file 은 images 폴더 안의 사진, url 은 BOOTH 상품 주소
+// 보유 아바타: file 은 사진 파일 이름, url 은 BOOTH 상품 주소
+// 사진을 하나도 안 올리면 이름만 있는 작은 칸으로 뜨고, 올리면 사진 칸이 생깁니다.
 const AVATARS = [
-  { name: "아바타 이름 1", file: "avatar-1.webp", url: "" },
-  { name: "아바타 이름 2", file: "avatar-2.webp", url: "" },
-  { name: "아바타 이름 3", file: "avatar-3.webp", url: "" },
-  { name: "아바타 이름 4", file: "avatar-4.webp", url: "" },
+  { name: "Airi",       file: "airi.webp",       url: "https://booth.pm/ko/items/6082686" },
+  { name: "Mayo",       file: "mayo.webp",       url: "https://booth.pm/ko/items/8122803" },
+  { name: "Selestia",   file: "selestia.webp",   url: "https://booth.pm/ko/items/4035411" },
+  { name: "Shinano",    file: "shinano.webp",    url: "https://booth.pm/ko/items/6106863" },
+  { name: "Sio",        file: "sio.webp",        url: "https://booth.pm/ko/items/5650156" },
+  { name: "Moe",        file: "moe.webp",        url: "https://booth.pm/ko/items/4667400" },
+  { name: "Kikyo",      file: "kikyo.webp",      url: "https://booth.pm/ko/items/3681787" },
+  { name: "Manuka",     file: "manuka.webp",     url: "https://booth.pm/ko/items/5058077" },
+  { name: "Ichise",     file: "ichise.webp",     url: "https://ikshop.booth.pm/items/3819580" },
+  { name: "Rindo",      file: "rindo.webp",      url: "https://booth.pm/ko/items/3443188" },
+  { name: "Leefa",      file: "leefa.webp",      url: "https://hyuuganatu.booth.pm/items/3659436" },
+  { name: "Fonmy",      file: "fonmy.webp",      url: "https://kaerimichi.booth.pm/items/3754944" },
+  { name: "Anri",       file: "anri.webp",       url: "", note: "판매 페이지 없음" },
+  { name: "Anon",       file: "anon.webp",       url: "https://nagatorokoyori.booth.pm/items/3564947" },
+  { name: "Chune only", file: "chune.webp",      url: "https://sisters.booth.pm/items/5335595" },
 ];
 
 /* 가격표
